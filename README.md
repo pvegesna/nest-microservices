@@ -31,8 +31,9 @@ This project contains two NestJS-based microservices: **Order Service** and **Pr
 ```bash
 git clone https://github.com/your-org/microservices-backend.git
 cd microservices-backend
+
 2. Environment Configuration
-Create .env files in both order-service and product-service folders:
+Create .env file in root:
 
 order-service/.env
 env
@@ -43,13 +44,7 @@ DB_PASSWORD=postgres
 DB_NAME=microservices
 
 PRODUCT_SERVICE_URL=http://product-service:3001/api/products
-product-service/.env
-env
-DB_HOST=postgres
-DB_PORT=5432
-DB_USER=postgres
-DB_PASSWORD=postgres
-DB_NAME=microservices
+
 3. Start All Services
 bash
 docker-compose up --build
@@ -72,8 +67,10 @@ GET /api/products
 Sample Product Payload
 json
 {
-  "name": "Laptop",
-  "price": 1200
+    "id": 1,
+    "name": "laptop",
+    "price": 8000,
+    "stock": 250
 }
 
 🧾 Order Service
