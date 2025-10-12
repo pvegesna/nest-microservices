@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "module": "NodeNext",       // ✅ Capitalization matters
+    "target": "ESNext",         // ✅ Use ESNext or ES2022
+    "moduleResolution": "Node",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true
+  }
+}
